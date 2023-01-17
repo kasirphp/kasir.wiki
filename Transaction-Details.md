@@ -47,3 +47,36 @@ Kasir::make(12000)
 > If `order_id` is not unique, it will return an `MidtransApiException`.
 
 
+## Gross Amount and Order ID in One Method
+
+`Kasir` also comes with a `transactionDetails()` method that accepts an `array` or `Closure` as its parameter. This method takes an array with `gross_amount` and `order_id` as its keys.
+
+```php
+$transaction_details = [
+    'gross_amount' => 10000,
+    'order_id' => 'order-'.Str::random(10),
+];
+```
+
+Then pass it as the parameter:
+
+```php
+Kasir::make()
+    ->transactionDetails($transaction_details);
+```
+
+or pass a `Closure` as the parameter:
+
+```php
+Kasir::make()
+    ->transactionDetails(fn () => [
+        'gross_amount' => 10000,
+        'order_id' => 'order-'.Str::random(10),
+    ]);
+```
+
+> `gross_amount` should be an **integer greater than 0**, and `order_id` should be **an unique string**.
+
+
+
+
