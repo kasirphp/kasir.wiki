@@ -1,10 +1,10 @@
 ## Getting Started
-Transaction details allows the merchant to refer the transaction in the [Merchant Account Portal (MAP) page](https://dashboard.midtrans.com/transactions). These parameters includes Customer's Information, Billing Address, Shipping Address, Item Details, etc. You can add this parameters to the `Kasir` object using pre-defined methods.
+Transaction details allow the merchant to reference the transaction on the [Merchant Account Portal (MAP) page](https://dashboard.midtrans.com/transactions). These parameters include the customer's information, billing address, shipping address, item details, etc. You can add these parameters to the Kasir object using predefined methods.
 
 
 ## Gross Amount
 
-Gross amount is how much your user will be charged. Gross amount is **required** if there are no items that have price and quantities passed in the transaction.
+The gross amount is how much your user will be charged. It is required if there are no items with prices and quantities passed in the transaction.
 
 To define a gross amount, you can do it when you initialise `Kasir`:
 
