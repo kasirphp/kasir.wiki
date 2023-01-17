@@ -1,5 +1,5 @@
 ## Getting Started
-Transaction details allows the merchant to refer the transaction in the (Merchant Account Portal (MAP) page)(https://dashboard.midtrans.com/transactions). These parameters includes Customer's Information, Billing Address, Shipping Address, Item Details, etc. You can add this parameters to the `Kasir` object using pre-defined methods.
+Transaction details allows the merchant to refer the transaction in the [Merchant Account Portal (MAP) page](https://dashboard.midtrans.com/transactions). These parameters includes Customer's Information, Billing Address, Shipping Address, Item Details, etc. You can add this parameters to the `Kasir` object using pre-defined methods.
 
 
 ## Gross Amount
