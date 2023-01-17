@@ -1,4 +1,4 @@
 - [Installation](https://github.com/kasirphp/kasir/wiki/Installation)
 - Payment Information
 - Core API
-- [Installation](https://github.com/kasirphp/kasir/wiki/Snap)
+- [Snap](https://github.com/kasirphp/kasir/wiki/Snap)
