@@ -79,6 +79,41 @@ Kasir::make()
 
 > `gross_amount` should be an **integer greater than 0**, and `order_id` should be **an unique string**.
 
+> Please refer to [Midtrans' Documentation about 'transaction_details' object](https://docs.midtrans.com/en/technical-reference/payment-link-api?id=transaction_details-object)
 
 
+## Item Details
 
+You can add 'items_details' as the transaction information. This items will appear in your transactions in Merchant Account Portal.
+
+You can use `itemDetails()` method to add item details to your `Kasir` object. This method accepts an `array` or a `Closure` that returns an array as its parameter. The required key for the array parameters are:
+- 'name': `string`
+- 'price': `int`
+- 'quantity': `int`
+
+> Please refer to [Midtrans' Documentation about 'item_details' object](https://docs.midtrans.com/en/technical-reference/payment-link-api?id=item_details-object)
+
+Call this method to add your 'item_details':
+```php
+$items = [
+    [
+        'name' => 'Logitech MX Master 3',
+        'price' => 1433000
+        'quantity' => 1,
+    ], [
+        'name' => 'Keychron K3 v2',
+        'price' => 1500000
+        'quantity' => 1,
+    ],
+];
+
+Kasir::make()
+    ->itemDetails($items);
+```
+
+or use a `Closure` with the request from your Controller:
+
+```php
+Kasir::make()
+    ->itemDetails(fn () => $request['items']);
+```
