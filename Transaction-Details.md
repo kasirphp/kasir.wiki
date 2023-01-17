@@ -93,7 +93,7 @@ You can use `itemDetails()` method to add item details to your `Kasir` object. T
 
 > Please refer to [Midtrans' Documentation about 'item_details' object](https://docs.midtrans.com/en/technical-reference/payment-link-api?id=item_details-object)
 
-Call this method to add your 'item_details':
+Call `itemDetails()` method to add your 'item_details':
 ```php
 $items = [
     [
@@ -119,3 +119,28 @@ Kasir::make()
 ```
 
 > Note: `gross_amount` will be automatically calculated when you specify items with `quantity` and `price`. If `quantity` or `price` key is not specified and the `gross_amount` is null, it will throw an `Exception`. Refer to [Gross Amount section](#gross-amount).
+
+## Customer Details
+
+You can add 'customer_details' as the transaction information. This items will appear in your transactions in Merchant Account Portal.
+
+You can use `customerDetails()` method to add customer details to your `Kasir` object. This method accepts an `array` or a `Closure` that returns an array as its parameter. The required key for the array parameters are:
+- 'first_name': `string`
+- 'email': `string`
+- 'phone': `int`
+
+But, you can add optional parameters as follows:
+- 'last_name': `string`
+- 'notes': `string`
+
+> Please refer to [Midtrans' Documentation about 'customer_details' object](https://docs.midtrans.com/en/technical-reference/payment-link-api?id=customer_details-object)
+
+Call `customerDetails()` method to add your `customer_details`:
+
+```php
+$user = User::where('first_name', 'Risang')->get()->first();
+
+Kasir::make()
+    ->itemDetails($items)
+    ->customerDetails($user->toArray())
+```
