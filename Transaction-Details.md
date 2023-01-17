@@ -142,5 +142,5 @@ $user = User::where('first_name', 'Risang')->get()->first();
 
 Kasir::make()
     ->itemDetails($items)
-    ->customerDetails($user->toArray())
+    ->customerDetails($user->toArray());
 ```
