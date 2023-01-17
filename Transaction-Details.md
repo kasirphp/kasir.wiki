@@ -30,7 +30,17 @@ Order ID can be used to differentiate order and payments in your app. Order ID s
 $order_id = 'order-'.Str::random(10)
 
 Kasir::make(12000)
-     ->orderId($order_id);
+    ->orderId($order_id);
 ```
+
+You can also pass a `Closure` as a parameter. This anonymous function will be executed when used as the parameter.
+
+```php
+Kasir::make(12000)
+    ->orderId(function () {
+        return 'order-'.Str::random(10);
+    });
+```
+
 
 > If `order_id` is not unique, it will return an `MidtransApiException`.
