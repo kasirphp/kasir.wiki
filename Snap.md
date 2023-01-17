@@ -17,7 +17,7 @@ Snap::make()
     ->payRedirect();
 ```
 
-This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](https://github.com/kasirphp/kasir/wiki/Snap#configuring-redirect-url-after-payment) 
+This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment) 
 
 ## Configuring Redirect URL After Payment
 Please refer to this Midtrans documentation: https://docs.midtrans.com/en/snap/advanced-feature?id=configuring-redirect-url
