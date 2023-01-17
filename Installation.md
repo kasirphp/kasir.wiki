@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 Kasir has a few requirements to run:
 - PHP 8.0+
