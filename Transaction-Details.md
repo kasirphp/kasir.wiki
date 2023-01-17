@@ -117,3 +117,5 @@ or use a `Closure` with the request from your Controller:
 Kasir::make()
     ->itemDetails(fn () => $request['items']);
 ```
+
+> Note: `gross_amount` will be automatically calculated when you specify items with `quantity` and `price`. If `quantity` or `price` key is not specified and the `gross_amount` is null, it will throw an `Exception`. Refer to [Gross Amount section](#gross-amount).
