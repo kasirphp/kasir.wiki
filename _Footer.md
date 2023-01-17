@@ -1,0 +1,1 @@
+Kasir is not affiliated by Midtrans. Midtrans name and Midtrans Logo are trademark of Midtrans (PT Midtrans).
