@@ -1,1 +1,3 @@
-Kasir is not affiliated by Midtrans. Midtrans name and Midtrans Logo are trademark of Midtrans (PT Midtrans).
+© 2023 Kasir
+
+"Midtrans" and Midtrans Logo are trademark of Midtrans (PT Midtrans). Kasir is not affiliated by Midtrans.
