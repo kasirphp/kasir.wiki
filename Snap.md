@@ -14,7 +14,7 @@ Snap::make()
     ->billingAddress($billing_address)
     ->shippingAddress($shipping_address)
     ->itemDetails($items)
-    ->payRedirect();
+    ->redirect();
 ```
 
 This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment) 
