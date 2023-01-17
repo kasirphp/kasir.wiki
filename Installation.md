@@ -9,4 +9,4 @@ To get started charging your customer via Midtrans, install Kasir in your applic
 composer require kasir/kasir
 ```
 
-Now you're ready to use Kasir in your controller.
+Now you're ready to use Kasir in your controller. Go to [Transaction Details page](/kasirphp/kasir/wiki/Transaction-Details) to get start.
