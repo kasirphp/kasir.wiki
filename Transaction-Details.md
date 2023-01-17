@@ -21,7 +21,9 @@ Kasir::make()
 
 This parameter requires an integer that represents payment in Indonesian Rupiah (IDR).
 
-> Parameter must be larger than 0.
+If payment process is initiated without `gross_amount` defined at initialisation or using `grossAmount()` method, your application will throw the `ZeroGrossAmountException`.
+
+> Parameter must be greater than 0.
 
 
 ## Order ID
