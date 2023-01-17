@@ -4,7 +4,7 @@ Transaction details allows the merchant to refer the transaction in the [Merchan
 
 ## Gross Amount
 
-Gross amount is how much your user will be charged. Gross amount is **required** if there is no items that have price and quantities passed in the transaction.
+Gross amount is how much your user will be charged. Gross amount is **required** if there are no items that have price and quantities passed in the transaction.
 
 To define a gross amount, you can do it when you initialise `Kasir`:
 
