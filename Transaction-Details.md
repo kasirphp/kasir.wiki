@@ -144,3 +144,7 @@ Kasir::make()
     ->itemDetails($items)
     ->customerDetails($user->toArray());
 ```
+
+
+## Billing Address and Shipping Address
+...
