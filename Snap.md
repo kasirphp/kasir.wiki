@@ -17,7 +17,54 @@ Snap::make()
     ->redirect();
 ```
 
-This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment) 
+This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment).
+
+
+## Configuring Enabled Payment Methods
+
+By default, Midtrans allows all payment methods to be used in payments. However, you can specify the accepted payment methods using the `enablePayments()` method. This method accepts an array of strings defining what the accepted payment methods are.
+
+The following example will enable only 'shopeepay' and 'bca_va' as the API's accepted payment methods:
+
+```php
+Snap::make()
+    ->itemDetails($items)
+    ->customerDetails($user)
+    ->enablePayments(['shopeepay', 'bca_va'])
+    ->redirect();
+```
+
+You can also disable some payment methods using the disablePayment() method, which will prevent the API from making payment requests using the defined payment methods.
+
+The following example will disable only 'credit_card' from the API's accepted payment methods.
+
+```php
+Snap::make()
+    ->itemDetails($items)
+    ->customerDetails($user)
+    ->disablePayments(['credit_card']) // This will disable credit card as the payment method.
+    ->redirect();
+```
+
+The accepted array values are:
+- `credit_card`: Credit Card
+- `cimb_clicks`: CIMB Clicks
+- `bca_klikbca`: BCA KlikBCA
+- `bca_klikpay`: BCA KlikPay
+- `bri_epay`: BNI ePay
+- `echannel`: Mandiri Virtual Account
+- `permata_va`: Permata Virtual Account
+- `bca_va`: BCA Virtual Account
+- `bni_va`: BNI Virtual Account
+- `bri_va`: BRI Virtual Account
+- `danamon_online`: Danamon Online
+- `uob_ezpay`: UOB EZ Pay
+- `gopay`: GoPay
+- `shopeepay`: ShopeePay
+- `indomaret`: Indomaret
+- `alfamart`: Alfamart
+- `akulaku`: Akulaku
+- `kredivo`: Kredivo
 
 ## Configuring Redirect URL After Payment
 Please refer to this Midtrans documentation: https://docs.midtrans.com/en/snap/advanced-feature?id=configuring-redirect-url
