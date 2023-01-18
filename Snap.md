@@ -5,7 +5,7 @@ Snap is a pre-built interface offered by Midtrans to start accepting payment eas
 
 
 ## Snap Redirect
-To use Snap Redirect, you can use `Snap` class that comes with Kasir. Create a `Snap` class with the transaction details, and call the `payRedirect()` method. 
+To use Snap Redirect, you can use `Snap` class that comes with Kasir. Create a `Snap` class with the transaction details, and call the `redirect()` method. 
 
 ```php
 Snap::make()
