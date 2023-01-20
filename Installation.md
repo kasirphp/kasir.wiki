@@ -17,11 +17,19 @@ composer require kasir/kasir
 Then, add Midtrans' Client Key and Server Key to your `.env` file.
 
 ```dotenv
+MIDTRANS_CLIENT_KEY= // Your PRODUCTION Client Key
+MIDTRANS_SERVER_KEY= // Your PRODUCTION Server Key
 MIDTRANS_CLIENT_KEY_SANDBOX= // Your SANDBOX Client Key
 MIDTRANS_SERVER_KEY_SANDBOX= // Your SANDBOX Server Key
 
-KASIR_PRODUCTION=
+KASIR_PRODUCTION=false
 ```
+
+Note that Midtrans has two separate key for Production and Sandbox mode. The key used is determined by your `KASIR_PRODUCTION` environment.
+
+For example, if `KASIR_PRODUCTION` is set to `false`, then Kasir will use `MIDTRANS_CLIENT_KEY_SANDBOX` as your client key. Same applied to the server key.
+
+Don't forget to change your `KASIR_PRODUCTION` mode to `true` when deploying to production. 
 
 ### Publish Configuration file
 
