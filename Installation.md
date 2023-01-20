@@ -4,9 +4,33 @@ Kasir has a few requirements to run:
 - Laravel 8.0+
 
 ## Installation
+
+### Install via Composer
+
 To get started charging your customer via Midtrans, install Kasir in your application using Composer:
-```bash
+```shell
 composer require kasir/kasir
 ```
 
-Now you're ready to use Kasir in your controller. Go to [Transaction Details page](/kasirphp/kasir/wiki/Transaction-Details) to get start.
+### Configure .env file
+
+Then, add Midtrans' Client Key and Server Key to your `.env` file.
+
+```dotenv
+MIDTRANS_CLIENT_KEY_SANDBOX= // Your SANDBOX Client Key
+MIDTRANS_SERVER_KEY_SANDBOX= // Your SANDBOX Server Key
+
+KASIR_PRODUCTION=
+```
+
+### Publish Configuration file
+
+Optionally, you can publish the configuration file:
+
+```shell
+php artisan vendor:publish --tag=kasir-config
+```
+
+Now you're ready to use Kasir in your controller. 
+Go to [Transaction Details page](/kasirphp/kasir/wiki/Transaction-Details) to get started.
+
