@@ -1,5 +1,15 @@
+## Table of Contents
+
+- [Requirements](#requirements)
+- [Installation](#installation)
+    - [Install via Composer](#install-via-composer)
+    - [Configure .env file](#configure-env-file)
+    - [Publish Configuration File](#publish-configuration-file)
+
 ## Requirements
+
 Kasir has a few requirements to run:
+
 - PHP 8.0+
 - Laravel 8.0+
 
@@ -8,6 +18,7 @@ Kasir has a few requirements to run:
 ### Install via Composer
 
 To get started charging your customer via Midtrans, install Kasir in your application using Composer:
+
 ```shell
 composer require kasir/kasir
 ```
@@ -25,11 +36,13 @@ MIDTRANS_SERVER_KEY_SANDBOX= // Your SANDBOX Server Key
 KASIR_PRODUCTION=false
 ```
 
-Note that Midtrans has two separate key for Production and Sandbox mode. The key used is determined by your `KASIR_PRODUCTION` environment.
+Note that Midtrans has two separate key for Production and Sandbox mode. The key used is determined by
+your `KASIR_PRODUCTION` environment.
 
-For example, if `KASIR_PRODUCTION` is set to `false`, then Kasir will use `MIDTRANS_CLIENT_KEY_SANDBOX` as your client key. Same applied to the server key.
+For example, if `KASIR_PRODUCTION` is set to `false`, then Kasir will use `MIDTRANS_CLIENT_KEY_SANDBOX` as your client
+key. Same applied to the server key.
 
-Don't forget to change your `KASIR_PRODUCTION` mode to `true` when deploying to production. 
+Don't forget to change your `KASIR_PRODUCTION` mode to `true` when deploying to production.
 
 ### Publish Configuration file
 
@@ -39,6 +52,6 @@ Optionally, you can publish the configuration file:
 php artisan vendor:publish --tag=kasir-config
 ```
 
-Now you're ready to use Kasir in your controller. 
+Now you're ready to use Kasir in your controller.
 Go to [Transaction Details page](/kasirphp/kasir/wiki/Transaction-Details) to get started.
 

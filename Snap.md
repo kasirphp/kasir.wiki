@@ -1,11 +1,21 @@
+## Table of Contents
+
+- [Getting Started](#getting-started)
+- [Snap Redirect](#snap-redirect)
+- [Configuring Enabled Payment Methods](#configuring-enabled-payment-methods)
+- [Configuring Redirect URL after Payment](#configuring-redirect-url-after-payment)
+
 ## Getting Started
-Snap is a pre-built interface offered by Midtrans to start accepting payment easily. Snap can be displayed as a pop-up within your app or as a  web page redirect URL hosted by Midtrans.
+
+Snap is a pre-built interface offered by Midtrans to start accepting payment easily. Snap can be displayed as a pop-up
+within your app or as a web page redirect URL hosted by Midtrans.
 
 <img width="210" align="center" alt="Midtrans Snap Pop-up" src="https://user-images.githubusercontent.com/36572342/212890194-36435c27-bd56-4f27-9dea-1e8812ff9ce7.png">
 
-
 ## Snap Redirect
-To use Snap Redirect, you can use `Snap` class that comes with Kasir. Create a `Snap` class with the transaction details, and call the `redirect()` method. 
+
+To use Snap Redirect, you can use `Snap` class that comes with Kasir. Create a `Snap` class with the transaction
+details, and call the `redirect()` method.
 
 ```php
 Snap::make()
@@ -17,12 +27,15 @@ Snap::make()
     ->redirect();
 ```
 
-This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page. After the payment is successful, you can redirect the Snap page back to your application back. Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment).
-
+This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page.
+After the payment is successful, you can redirect the Snap page back to your application back.
+Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment).
 
 ## Configuring Enabled Payment Methods
 
-By default, Midtrans allows all payment methods to be used in payments. However, you can specify the accepted payment methods using the `enablePayments()` method. This method accepts an array of strings defining what the accepted payment methods are.
+By default, Midtrans allows all payment methods to be used in payments. However, you can specify the accepted payment
+methods using the `enablePayments()` method. This method accepts an array of strings defining what the accepted payment
+methods are.
 
 The following example will enable only 'shopeepay' and 'bca_va' as the API's accepted payment methods:
 
@@ -34,7 +47,8 @@ Snap::make()
     ->redirect();
 ```
 
-You can also disable some payment methods using the disablePayment() method, which will prevent the API from making payment requests using the defined payment methods.
+You can also disable some payment methods using the disablePayment() method, which will prevent the API from making
+payment requests using the defined payment methods.
 
 The following example will disable only 'credit_card' from the API's accepted payment methods.
 
@@ -47,6 +61,7 @@ Snap::make()
 ```
 
 The accepted array values are:
+
 - `credit_card`: Credit Card
 - `cimb_clicks`: CIMB Clicks
 - `bca_klikbca`: BCA KlikBCA
@@ -67,4 +82,6 @@ The accepted array values are:
 - `kredivo`: Kredivo
 
 ## Configuring Redirect URL After Payment
-Please refer to this Midtrans documentation: https://docs.midtrans.com/en/snap/advanced-feature?id=configuring-redirect-url
+
+Please refer to this Midtrans
+documentation: https://docs.midtrans.com/en/snap/advanced-feature?id=configuring-redirect-url
