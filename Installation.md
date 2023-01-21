@@ -1,10 +1,10 @@
-## Table of Contents
-
-- [Requirements](#requirements)
-- [Installation](#installation)
-    - [Install via Composer](#install-via-composer)
-    - [Configure .env file](#configure-env-file)
-    - [Publish Configuration File](#publish-configuration-file)
+<!-- TOC -->
+  * [Requirements](#requirements)
+  * [Installation](#installation)
+    * [Install via Composer](#install-via-composer)
+    * [Configure .env file](#configure-env-file)
+    * [Publish Configuration file](#publish-configuration-file)
+<!-- TOC -->
 
 ## Requirements
 

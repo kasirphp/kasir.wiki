@@ -1,11 +1,12 @@
-## Table of Contents
-
-- [Getting Started](#getting-started)
-- [Gross Amount](#gross-amount)
-- [Order ID](#order-id)
-- [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
-- [Customer Details](#customer-details)
-- [Billing Address and Shipping Address](#billing-address-and-shipping-address)
+<!-- TOC -->
+  * [Getting Started](#getting-started)
+  * [Gross Amount](#gross-amount)
+  * [Order ID](#order-id)
+  * [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
+  * [Item Details](#item-details)
+  * [Customer Details](#customer-details)
+  * [Billing Address and Shipping Address](#billing-address-and-shipping-address)
+<!-- TOC -->
 
 ## Getting Started
 

@@ -1,9 +1,9 @@
-## Table of Contents
-
-- [Getting Started](#getting-started)
-- [Snap Redirect](#snap-redirect)
-- [Configuring Enabled Payment Methods](#configuring-enabled-payment-methods)
-- [Configuring Redirect URL after Payment](#configuring-redirect-url-after-payment)
+<!-- TOC -->
+  * [Getting Started](#getting-started)
+  * [Snap Redirect](#snap-redirect)
+  * [Configuring Enabled Payment Methods](#configuring-enabled-payment-methods)
+  * [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment)
+<!-- TOC -->
 
 ## Getting Started
 
