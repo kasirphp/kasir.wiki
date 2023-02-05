@@ -1,6 +1,8 @@
 <!-- TOC -->
   * [Getting Started](#getting-started)
+  * [Convert from Kasir Instance](#convert-from-kasir-instance)
   * [Snap Redirect](#snap-redirect)
+  * [Snap Pop-up](#snap-pop-up)
   * [Configuring Enabled Payment Methods](#configuring-enabled-payment-methods)
   * [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment)
 <!-- TOC -->
@@ -12,24 +14,95 @@ within your app or as a web page redirect URL hosted by Midtrans.
 
 <img width="210" align="center" alt="Midtrans Snap Pop-up" src="https://user-images.githubusercontent.com/36572342/212890194-36435c27-bd56-4f27-9dea-1e8812ff9ce7.png">
 
+## Convert from Kasir Instance
+
+If you already have a Kasir instance, you can convert it to Snap instance by calling `snap()` method.
+
+```php
+// use \Kasir\Kasir\Kasir;
+
+$kasir = Kasir::make()
+    ->customerDetails($user)
+    ->billingAddress($billing_address)
+    ->shippingAddress($shipping_address)
+    ->itemDetails($items)
+    ->redirect();
+
+$snap = $kasir->snap();
+```
+
+`$snap` is now a `Snap` instance. You can use it to generate Snap redirect URL or Snap pop-up.
+
 ## Snap Redirect
 
 To use Snap Redirect, you can use `Snap` class that comes with Kasir. Create a `Snap` class with the transaction
 details, and call the `redirect()` method.
 
 ```php
-Snap::make()
+// use Kasir\Kasir\Snap;
+
+$snap = Snap::make()
     ->grossAmount(20000)
     ->customerDetails($user)
     ->billingAddress($billing_address)
     ->shippingAddress($shipping_address)
     ->itemDetails($items)
-    ->redirect();
+    
+return $snap->redirect();
+```
+
+Or from a Kasir instance.
+
+```php
+$kasir = Kasir::make()
+    ->grossAmount(20000)
+    ->customerDetails($user)
+    ->billingAddress($billing_address)
+    ->shippingAddress($shipping_address)
+    ->itemDetails($items);
+    
+return $kasir->snap()->redirect();
 ```
 
 This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page.
 After the payment is successful, you can redirect the Snap page back to your application back.
 Read [Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment).
+
+## Snap Pop-up
+
+To use Snap Pop-up, create a `Snap` class with the transaction details.
+
+```php
+$snap = Snap::make()
+    ->customerDetails($user)
+    ->billingAddress($billing_address)
+    ->shippingAddress($shipping_address)
+    ->itemDetails($items);
+```
+
+Then, call the `getToken()` method to get the Snap token and pass it to your view.
+
+```php
+$token = $snap->getToken();
+
+return view('checkout', compact('token'));
+```
+
+This method will request Midtrans for a Snap token.
+
+Create a button in your view and add some ID to your button element. Then, include `<x-kasir::snap-script />` blade
+component in your view, and pass the Snap token and button ID to the component.
+
+```
+<!-- This is the Snap pop-up button. -->
+<button id="pay-button">Pay!</button>
+
+<!-- This is the Snap pop-up script. -->
+<x-kasir::snap-script :id="pay-button" :token={{ $token }}/>
+```
+
+After the payment is successful, you can redirect the Snap page back to your application back. Read
+[Configuring Redirect URL After Payment](#configuring-redirect-url-after-payment).
 
 ## Configuring Enabled Payment Methods
 
@@ -43,21 +116,19 @@ The following example will enable only 'shopeepay' and 'bca_va' as the API's acc
 Snap::make()
     ->itemDetails($items)
     ->customerDetails($user)
-    ->enablePayments(['shopeepay', 'bca_va'])
-    ->redirect();
+    ->enablePayments(['shopeepay', 'bca_va']);
 ```
 
 You can also disable some payment methods using the disablePayment() method, which will prevent the API from making
 payment requests using the defined payment methods.
 
-The following example will disable only 'credit_card' from the API's accepted payment methods.
+The following example will disable only 'credit_card' from the APIs accepted payment methods.
 
 ```php
 Snap::make()
     ->itemDetails($items)
     ->customerDetails($user)
-    ->disablePayments(['credit_card']) // This will disable credit card as the payment method.
-    ->redirect();
+    ->disablePayments(['credit_card']); // This will disable credit card as the payment method.
 ```
 
 The accepted array values are:
@@ -84,4 +155,4 @@ The accepted array values are:
 ## Configuring Redirect URL After Payment
 
 Please refer to this Midtrans
-documentation: https://docs.midtrans.com/en/snap/advanced-feature?id=configuring-redirect-url
+documentation: https://docs.midtrans.com/docs/snap-advanced-feature#configuring-redirect-url

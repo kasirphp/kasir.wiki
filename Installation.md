@@ -37,7 +37,7 @@ KASIR_PRODUCTION=false
 ```
 
 Note that Midtrans has two separate key for Production and Sandbox mode. The key used is determined by
-your `KASIR_PRODUCTION` environment.
+your `KASIR_PRODUCTION` environment. The default value is `false`, which means Kasir will use the Sandbox key.
 
 For example, if `KASIR_PRODUCTION` is set to `false`, then Kasir will use `MIDTRANS_CLIENT_KEY_SANDBOX` as your client
 key. Same applied to the server key.
@@ -52,6 +52,9 @@ Optionally, you can publish the configuration file:
 php artisan vendor:publish --tag=kasir-config
 ```
 
-Now you're ready to use Kasir in your controller.
-Go to [Transaction Details page](/kasirphp/kasir/wiki/Transaction-Details) to get started.
+This config file is located at `config/kasir.php`. You can change the configuration to your liking.
 
+Now you're ready to use Kasir in your controller.
+
+Go to [Transaction page](Transaction) to get started.
+Go to [Snap page](Snap) to get started.
