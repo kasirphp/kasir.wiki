@@ -1,12 +1,14 @@
 <!-- TOC -->
-  * [Getting Started](#getting-started)
-  * [Creating Transaction](#creating-transaction)
-  * [Order ID](#order-id)
-  * [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
-  * [Customer Details](#customer-details)
-  * [Billing Address](#billing-address)
-  * [Shipping Address](#shipping-address)
-  * [Item Details](#item-details)
+
+* [Getting Started](#getting-started)
+* [Creating Transaction](#creating-transaction)
+* [Order ID](#order-id)
+* [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
+* [Customer Details](#customer-details)
+* [Billing Address](#billing-address)
+* [Shipping Address](#shipping-address)
+* [Item Details](#item-details)
+
 <!-- TOC -->
 
 ## Getting Started
@@ -244,3 +246,8 @@ $kasir = Kasir::make(1000)
         })->toArray();
     });
 ```
+
+## Next Step
+
+After you have created the `Kasir` object with those configurations, you can use it to charge your costumer or add
+another configurations using [Payment](Payment) and [Snap](Snap).
