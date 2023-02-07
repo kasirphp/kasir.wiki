@@ -1,14 +1,13 @@
 <!-- TOC -->
-
-* [Getting Started](#getting-started)
-* [Creating Transaction](#creating-transaction)
-* [Order ID](#order-id)
-* [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
-* [Customer Details](#customer-details)
-* [Billing Address](#billing-address)
-* [Shipping Address](#shipping-address)
-* [Item Details](#item-details)
-
+  * [Getting Started](#getting-started)
+  * [Creating Transaction](#creating-transaction)
+  * [Order ID](#order-id)
+  * [Gross Amount and Order ID in One Method](#gross-amount-and-order-id-in-one-method)
+  * [Customer Details](#customer-details)
+  * [Billing Address](#billing-address)
+  * [Shipping Address](#shipping-address)
+  * [Item Details](#item-details)
+  * [Next Step](#next-step)
 <!-- TOC -->
 
 ## Getting Started
