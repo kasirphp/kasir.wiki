@@ -6,6 +6,8 @@ selected. You can charge, tokenize credit card, approve, deny, refund, or cancel
 Every method in this page will return a `MidtransResponse` instance, which inherits from Laravel `Response` class with
 additional features and methods.
 
+> Before you start using this API, you may also need to configure the [Transaction Details](Transaction Details). 
+
 ## Charge Transaction
 
 To perform a transaction with various available payment methods and features, you can use `->charge()` method. This will

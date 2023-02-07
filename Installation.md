@@ -55,6 +55,3 @@ php artisan vendor:publish --tag=kasir-config
 This config file is located at `config/kasir.php`. You can change the configuration to your liking.
 
 Now you're ready to use Kasir in your controller.
-
-Go to [Transaction page](Transaction) to get started.
-Go to [Snap page](Snap) to get started.

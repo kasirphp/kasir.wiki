@@ -3,7 +3,7 @@ breeze.
 
 Get started with [Installation](Installation).
 
-Configure the [Transaction](Transaction).
+Configure the [Transaction Details](Transaction Details).
 
 Configure the [Payment Methods](Payment-Methods).
 
