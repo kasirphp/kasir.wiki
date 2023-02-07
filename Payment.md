@@ -16,8 +16,15 @@
       * [CIMB Clicks](#cimb-clicks)
       * [UOB EZpay](#uob-ezpay)
     * [E-Money](#e-money)
+      * [QRIS](#qris)
+      * [GoPay](#gopay)
+      * [ShopeePay](#shopeepay)
     * [Over the Counter](#over-the-counter)
+      * [Indomaret](#indomaret)
+      * [Alfamart](#alfamart)
     * [Cardless Credit](#cardless-credit)
+      * [Akulaku](#akulaku)
+      * [Kredivo](#kredivo)
 <!-- TOC -->
 
 ## Getting Started
@@ -201,8 +208,91 @@ $kasir = Kasir::make(10000)
 
 ### E-Money
 
+#### QRIS
+
+Use `->qris()` method to perform a QRIS payment. This method receives 'acquirer' as a parameter. The possible value
+for `acquirer` is `'gopay'` or `'airpay shopee'`.
+
+```php
+$kasir = Kasir::make(10000)
+    ->qris('gopay');
+
+//or
+
+$kasir = Kasir::make(10000)
+    ->qris('airpay shopee');
+```
+
+#### GoPay
+
+Use `->gopay()` method to perform a GoPay payment. This method receives these parameters:
+
+- `$enable_callback` - Required for GoPay deeplink/QRIS. To determine appending callback URL in the deeplink. Default
+  value: `false`.
+- `$callback_url` - The HTTP or Deeplink URL to which the customer is redirected from Gojek app after successful
+  payment. Default value: callback_url in dashboard settings.
+- `$account_id` - Required for GoPay Tokenization. The customer account ID linked during Create Pay Account API.
+- `$payment_option_token` - Required for GoPay Tokenization. Token to specify the payment option made by the customer
+  from Get Pay Account API metadata.
+- `$pre_auth` - Set the value to true to reserve the specified amount from the customer balance. Once the customer
+  balance is reserved, you can initiate a subsequent Capture API request. Default value: `false`.
+- `$recurring` - Set the value to true to mark as a recurring payment. Default value: `false`.
+
+```php
+$kasir = Kasir::make(10000)
+    ->gopay(true, 'https://yourdomain.com/payment/success');
+```
+
+#### ShopeePay
+
+Use `->shopeepay()` method to perform a ShopeePay payment. This method receives `callback_url` as a parameter, which is
+the HTTP or Deeplink URL to which the customer is redirected from Shopee app after successful payment.
+
+```php
+$kasir = Kasir::make(10000)
+    ->shopeepay('https://yourdomain.com/payment/success');
+```
+
 ### Over the Counter
+
+#### Indomaret
+
+Use `->indomaret()` method to perform a Indomaret payment. This method receives `message` as a parameter.
+
+```php
+$kasir = Kasir::make(10000)
+    ->indomaret('Payment for Order #123');
+```
+
+#### Alfamart
+
+Use `->alfamart()` method to perform a Alfamart payment. This method receives these parameters:
+
+- `$alfamart_free_text_1` - Customizable first row of text on the Alfamart printed receipt.
+- `$alfamart_free_text_2` - Customizable second row of text on the Alfamart printed receipt.
+- `$alfamart_free_text_3` - Customizable third row of text on the Alfamart printed receipt.
+
+```php
+$kasir = Kasir::make(10000)
+    ->alfamart('Payment for', 'Order #123');
+```
 
 ### Cardless Credit
 
+#### Akulaku
 
+Use `->akulaku()` method to perform a Akulaku payment.
+
+```php
+$kasir = Kasir::make(10000)
+    ->akulaku();
+```
+
+#### Kredivo
+
+Use `->kredivo()` method to perform a Kredivo payment.
+
+```php
+$kasir = Kasir::make(10000)
+    ->kredivo();
+```
