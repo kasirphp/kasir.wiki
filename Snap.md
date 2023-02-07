@@ -14,6 +14,8 @@ within your app or as a web page redirect URL hosted by Midtrans.
 
 <img width="210" align="center" alt="Midtrans Snap Pop-up" src="https://user-images.githubusercontent.com/36572342/212890194-36435c27-bd56-4f27-9dea-1e8812ff9ce7.png">
 
+> Before you start using this API, you may also need to configure the [Transaction Details](Transaction-Details).
+
 ## Convert from Kasir Instance
 
 If you already have a Kasir instance, you can convert it to Snap instance by calling `snap()` method.
