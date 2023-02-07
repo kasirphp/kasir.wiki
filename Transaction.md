@@ -62,7 +62,7 @@ $kasir = Kasir::make(1000)
     });
 ```
 
-> If `order_id` is not unique, it will return an `MidtransApiException`.
+> If `order_id` is not unique, it will throw `MidtransApiException` calling the API.
 
 ## Gross Amount and Order ID in One Method
 
