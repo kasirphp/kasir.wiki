@@ -5,4 +5,6 @@ Get started with [Installation](Installation).
 
 Configure the [Transaction](Transaction).
 
-Start charging your customers using [CoreAPI](Payment) and [Snap](Snap).
+Configure the [Payment Methods](Payment-Methods).
+
+Start charging your customers using [CoreAPI](CoreAPI) and [Snap](Snap).

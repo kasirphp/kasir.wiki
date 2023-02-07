@@ -18,7 +18,7 @@ customer's information, billing address, shipping address, item details, etc. Yo
 the `Kasir` object using predefined methods. All the methods also accept a `Closure` as a parameter. This anonymous
 function will be executed when it is used as the parameter.
 
-After creating a transaction, you can charge your customer using [CoreAPI](Payment) or [Snap](Snap).
+After creating a transaction, you can charge your customer using [CoreAPI](Payment-Methods) or [Snap](Snap).
 
 ## Creating Transaction
 
@@ -248,5 +248,6 @@ $kasir = Kasir::make(1000)
 
 ## Next Step
 
-After you have created the `Kasir` object with those configurations, you can use it to charge your costumer or add
-another configurations using [Payment](Payment) and [Snap](Snap).
+After you have created the `Kasir` object with those configurations, you can use it to charge your costumer
+using [CoreAPI](CoreAPI) or [Snap](Snap). Additionally, you can also add [Payment Methods](Payment-Methods)
+configurations.
