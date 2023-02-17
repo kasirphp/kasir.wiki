@@ -27,10 +27,11 @@ $kasir = Kasir::make()
     ->customerDetails($user)
     ->billingAddress($billing_address)
     ->shippingAddress($shipping_address)
-    ->itemDetails($items)
-    ->redirect();
+    ->itemDetails($items);
 
-$snap = $kasir->snap();
+$snap = $kasir->snap(); // [tl! focus]
+
+return $snap->redirect();
 ```
 
 `$snap` is now a `Snap` instance. You can use it to generate Snap redirect URL or Snap pop-up.
