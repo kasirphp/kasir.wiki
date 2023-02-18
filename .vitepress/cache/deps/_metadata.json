@@ -1,17 +1,11 @@
 {
-  "hash": "ae53197f",
-  "browserHash": "78a78c7d",
+  "hash": "03bcb528",
+  "browserHash": "fe359dbb",
   "optimized": {
     "vue": {
       "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
       "file": "vue.js",
-      "fileHash": "0a8e3364",
-      "needsInterop": false
-    },
-    "@theme/index": {
-      "src": "../../../../node_modules/vitepress/dist/client/theme-default/index.js",
-      "file": "@theme_index.js",
-      "fileHash": "63838a17",
+      "fileHash": "7a44f56e",
       "needsInterop": false
     }
   },

@@ -15,8 +15,8 @@ module.exports = {
             '/': sidebar(),
         },
         footer: {
-            message: 'Released under the MIT License.',
-            copyright: 'Copyright © 2019-present Evan You'
+            copyright: 'Copyright © 2023 Kasir',
+            message: '"Midtrans" and Midtrans Logo are trademark of Midtrans (PT Midtrans). Kasir is not affiliated by Midtrans.',
         }
     }
 }

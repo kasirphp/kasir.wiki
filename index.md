@@ -1,3 +1,7 @@
+---
+layout: home
+---
+
 <p align="center">
     <img src="https://raw.githubusercontent.com/kasirphp/kasir/master/art/svg/logo-wordmark-side.svg" alt="Kasir Logo">
 </p>
