@@ -1,6 +1,6 @@
 module.exports = {
-    title: 'Yang bener',
-    description: 'Yang bener',
+    title: 'KasirPHP',
+    description: 'Documentation for KasirPHP, a Laravel library for Midtrans payment gateway.',
 
     themeConfig: {
         nav: [
