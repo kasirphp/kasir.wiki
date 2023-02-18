@@ -28,15 +28,21 @@ If you already have a Kasir instance, you can convert it to Snap instance by cal
 ```php
 // use \Kasir\Kasir\Kasir;
 
+$snap = Snap::make() // [!code focus]
+    ->customerDetails($user) // [!code focus]
+    ->billingAddress($billing_address) // [!code focus]
+    ->shippingAddress($shipping_address) // [!code focus]
+    ->itemDetails($items); // [!code focus]
+
+// is equal to // [!code focus]
+
 $kasir = Kasir::make()
     ->customerDetails($user)
     ->billingAddress($billing_address)
     ->shippingAddress($shipping_address)
     ->itemDetails($items);
 
-$snap = $kasir->snap(); // [tl! focus]
-
-return $snap->redirect();
+$snap = $kasir->snap(); // [!code focus]
 ```
 
 `$snap` is now a `Snap` instance. You can use it to generate Snap redirect URL or Snap pop-up.
@@ -56,7 +62,7 @@ $snap = Snap::make()
     ->shippingAddress($shipping_address)
     ->itemDetails($items)
     
-return $snap->redirect();
+return $snap->redirect(); [!code focus]
 ```
 
 Or from a Kasir instance.
@@ -69,7 +75,7 @@ $kasir = Kasir::make()
     ->shippingAddress($shipping_address)
     ->itemDetails($items);
     
-return $kasir->snap()->redirect();
+return $kasir->snap()->redirect(); [!code focus]
 ```
 
 This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page.

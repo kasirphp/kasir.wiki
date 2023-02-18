@@ -2,6 +2,10 @@ module.exports = {
     title: 'Kasir',
     description: 'Documentation for KasirPHP, a Laravel library for Midtrans payment gateway.',
 
+    vue: {
+        reactivityTransform: true,
+    },
+
     themeConfig: {
         logo: '/logo.svg',
         nav: navbar(),
@@ -28,7 +32,6 @@ function navbar() {
 
 function sidebar() {
     return [
-        {text: 'Home', link: '/'},
         {text: 'Installation', link: '/installation'},
         {text: 'Transaction Details', link: '/transaction-details'},
         {text: 'Payment Methods', link: '/payment-methods'},

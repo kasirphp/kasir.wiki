@@ -18,4 +18,7 @@ hero:
   - theme: alt
     text: View on GitHub
     link: https://github.com/kasirphp/kasir
+
+features:
+    
 ---

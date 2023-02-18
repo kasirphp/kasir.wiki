@@ -9,7 +9,7 @@ export default {
     ...Theme,
     Layout() {
         return h(Theme.Layout, null, {
-            'home-features-after': () => h(HomeSponsors),
+            'home-features-before': () => h(HomeSponsors),
             'aside-ads-before': () => h(AsideSponsors)
         })
     },
