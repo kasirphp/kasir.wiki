@@ -1,0 +1,1 @@
+import{_ as t,c as a,o as e,a as r}from"./app.a4632aff.js";const f=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"Home.md"}'),n={name:"Home.md"},o=r("",5),s=[o];function i(p,c,l,m,d,_){return e(),a("div",null,s)}const u=t(n,[["render",i]]);export{f as __pageData,u as default};
