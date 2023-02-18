@@ -1,3 +1,8 @@
+---
+title: Snap
+
+---
+
 <!-- TOC -->
   * [Getting Started](#getting-started)
   * [Convert from Kasir Instance](#convert-from-kasir-instance)
@@ -96,7 +101,7 @@ This method will request Midtrans for a Snap token.
 Create a button in your view and add some ID to your button element. Then, include `<x-kasir::snap-script />` blade
 component in your view, and pass the Snap token and button ID to the component.
 
-```blade.php
+```html
 <!-- This is the Snap pop-up button. -->
 <button id="pay-button">Pay!</button>
 

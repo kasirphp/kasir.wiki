@@ -1,3 +1,8 @@
+---
+title: Payment Methods
+
+---
+
 <!-- TOC -->
   * [Getting Started](#getting-started)
   * [Payment Methods](#payment-methods)

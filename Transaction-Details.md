@@ -1,3 +1,8 @@
+---
+title: Transaction Details
+
+---
+
 <!-- TOC -->
   * [Getting Started](#getting-started)
   * [Creating Transaction](#creating-transaction)

@@ -1,3 +1,8 @@
+---
+title: Installation
+
+---
+
 <!-- TOC -->
   * [Requirements](#requirements)
   * [Installation](#installation)

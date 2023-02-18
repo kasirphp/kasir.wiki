@@ -1,3 +1,8 @@
+---
+title: Core API
+
+---
+
 <!-- TOC -->
 
 * [Getting Started](#getting-started)
