@@ -1,21 +1,24 @@
-import {ref, onMounted} from "vue";
-
-interface Sponsor {
-    name: string;
-    img: string;
-    url: string;
-}
+import { ref, onMounted } from 'vue'
 
 interface Sponsors {
-    monthly: Sponsor[];
-    oneTime: Sponsor[];
+    node: Sponsor[]
 }
 
+interface Sponsor {
+    login: string
+    url: string
+    avatarUrl: string
+    name?: string
+    twitterUsername?: string
+}
+
+// shared data across instances so we load only once.
 const data = ref()
-const dataUrl = "https://ghs.vercel.app/sponsors/risangbaskoro"
+
+const dataHost = 'https://sponsors.vuejs.org'
+const dataUrl = `${dataHost}/vite.json`
 
 export function useSponsor() {
-    // @ts-ignore
     onMounted(async () => {
         if (data.value) {
             return
@@ -24,34 +27,33 @@ export function useSponsor() {
         const result = await fetch(dataUrl)
         const json = await result.json()
 
-        console.log(json)
-
         data.value = mapSponsors(json)
     })
 
     return {
-        data
+        data,
     }
 }
 
 function mapSponsors(sponsors: Sponsors) {
     return [
         {
-            tier: 'Monthly Sponsors',
+            tier: 'Platinum Sponsor',
             size: 'big',
-            items: mapImgPath(sponsors['platinum'])
+            items: mapImgPath(sponsors['platinum']),
         },
         {
-            tier: 'One Time Sponsors',
+            tier: 'Gold Sponsors',
             size: 'medium',
-            items: mapImgPath(sponsors['gold'])
-        }
+            items: mapImgPath(sponsors['gold']),
+        },
     ]
 }
 
 function mapImgPath(sponsors: Sponsor[]) {
     return sponsors.map((sponsor) => ({
         ...sponsor,
-        img: data.value.avatar_url
+        name: sponsor.name || sponsor.login,
+        img: sponsor.avatarUrl,
     }))
 }
