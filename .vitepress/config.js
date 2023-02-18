@@ -45,7 +45,7 @@ function og() {
 function navbar() {
     return [
         {text: 'Home', link: '/'},
-        {text: 'Installation', link: '/installation'},
+        {text: 'Documentation', items: sidebar()},
     ]
 }
 
