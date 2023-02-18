@@ -62,7 +62,7 @@ $snap = Snap::make()
     ->shippingAddress($shipping_address)
     ->itemDetails($items)
     
-return $snap->redirect(); [!code focus]
+return $snap->redirect(); // [!code focus]
 ```
 
 Or from a Kasir instance.
@@ -75,7 +75,7 @@ $kasir = Kasir::make()
     ->shippingAddress($shipping_address)
     ->itemDetails($items);
     
-return $kasir->snap()->redirect(); [!code focus]
+return $kasir->snap()->redirect(); // [!code focus]
 ```
 
 This method will request Midtrans for a redirect URL and automatically redirect your page to Midtrans' hosted Snap page.

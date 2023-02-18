@@ -72,12 +72,17 @@ $kasir = Kasir::make(1000)
 
 ## Gross Amount and Order ID in One Method
 
+> ::: warning
+> This method is **deprecated** and will be removed in the next major release. 
+> Please use `grossAmount()` and `orderId()` method instead.
+> ::: 
+
 You can also set the gross amount and order ID in one method by passing an array as a parameter.
 
 ```php
 $kasir = Kasir::make()
     ->transactionDetails([
-        'gross_amount' => 1000,
+        'gross_amount' => 1000, [!code --]
         'order_id' => 'order-'.Str::random(10),
     ]);
 ```
@@ -169,8 +174,7 @@ $kasir = Kasir::make(1000)
 ## Shipping Address
 
 Shipping address is the address of the customer who is receiving the product. You can add these parameters to
-the `Kasir`
-object using predefined methods.
+the `Kasir` object using predefined methods.
 
 ```php
 $kasir = Kasir::make(1000)
