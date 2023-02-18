@@ -32,7 +32,7 @@ function sidebar() {
         {text: 'Installation', link: '/installation'},
         {text: 'Transaction Details', link: '/transaction-details'},
         {text: 'Payment Methods', link: '/payment-methods'},
-        {text: 'Core API', link: '/coreapi'},
+        {text: 'Core API', link: '/core-api'},
         {text: 'Snap API', link: '/snap'},
     ]
 }

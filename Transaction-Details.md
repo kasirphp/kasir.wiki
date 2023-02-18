@@ -254,5 +254,5 @@ $kasir = Kasir::make(1000)
 ## Next Step
 
 After you have created the `Kasir` object with those configurations, you can use it to charge your costumer
-using [CoreAPI](CoreAPI) or [Snap](Snap). Additionally, you can also add [Payment Methods](Payment-Methods)
+using [CoreAPI](Core-API) or [Snap](Snap). Additionally, you can also add [Payment Methods](Payment-Methods)
 configurations.

@@ -1,5 +1,5 @@
 * [Installation](Installation)
 * [Transaction Details](Transaction-Details)
 * [Payment Methods](Payment-Methods)
-* [CoreAPI](CoreAPI)
+* [CoreAPI](Core-API)
 * [Snap](Snap)
