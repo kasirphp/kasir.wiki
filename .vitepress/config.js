@@ -1,12 +1,10 @@
 module.exports = {
-    title: 'KasirPHP',
+    title: 'Kasir',
     description: 'Documentation for KasirPHP, a Laravel library for Midtrans payment gateway.',
 
     themeConfig: {
-        base: '/docs/',
-        nav: [
-            {text: 'Home', link: '/'},
-        ],
+        logo: '/logo.svg',
+        nav: navbar(),
         socialLinks: [
             {icon: 'twitter', link: 'https://twitter.com/i/communities/1623376036779130881'},
             {icon: 'github', link: 'https://github.com/kasirphp'},
@@ -15,10 +13,17 @@ module.exports = {
             '/': sidebar(),
         },
         footer: {
-            copyright: 'Copyright © 2023 Kasir',
+            copyright: 'Copyright © 2023 Risang Baskoro',
             message: '"Midtrans" and Midtrans Logo are trademark of Midtrans (PT Midtrans). Kasir is not affiliated by Midtrans.',
         }
     }
+}
+
+function navbar() {
+    return [
+        {text: 'Home', link: '/'},
+        {text: 'Installation', link: '/installation'},
+    ]
 }
 
 function sidebar() {

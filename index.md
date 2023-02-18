@@ -1,20 +1,21 @@
 ---
 layout: home
+
+title: "Kasir"
+titleTemplate: "Developer Friendly Laravel Midtrans Package"
+
+hero:
+  name: Kasir
+  text: Developer Friendly Laravel Midtrans Package
+  tagline: Integrate Laravel and Indonesian payment gateway the easy way.
+  actions:
+  - theme: brand
+    text: Introduction
+    link: /installation
+  - theme: alt
+    text: Why Kasir?
+    link: /installation
+  - theme: alt
+    text: View on GitHub
+    link: https://github.com/kasirphp/kasir
 ---
-
-<p align="center">
-    <img src="https://raw.githubusercontent.com/kasirphp/kasir/master/art/svg/logo-wordmark-side.svg" alt="Kasir Logo">
-</p>
-
-Kasir is a Laravel Package that make integrating your payment flow with [Midtrans](https://midtrans.com) feels like a
-breeze. It provides a simple and clean API to accept payment from your customers, refund a payment, and handle payment
-notifications.
-
-Get started with [Installation](Installation).
-
-Configure the [Transaction Details](Transaction-Details) to show details about your transaction in Midtrans Dashboard.
-
-Configure the [Payment Methods](Payment-Methods) and use [CoreAPI](CoreAPI) to start accepting payment or perform
-transaction.
-
-Use [Snap](Snap) to use pre-built interface offered by Midtrans to start accepting payment easily.

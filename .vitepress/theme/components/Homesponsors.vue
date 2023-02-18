@@ -7,9 +7,9 @@ const { data } = useSponsor()
 <template>
     <VPHomeSponsors
             v-if="data"
-            message="Vite es gratuito y de código abierto, hecho posible gracias a nuestros maravillosos patrocinadores."
-            action-text="Conviertete en un patrocinador"
-            action-link="https://github.com/sponsors/yyx990803"
+            message="Kasir is free and open source, made possible by our wonderful supporters."
+            action-text="Become a sponsor"
+            action-link="https://github.com/sponsors/risangbaskoro"
             :data="data"
     />
 </template>
