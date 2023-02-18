@@ -3,7 +3,7 @@ module.exports = {
     description: 'Documentation for KasirPHP, a Laravel library for Midtrans payment gateway.',
 
     themeConfig: {
-        base: '/',
+        base: '/kasirphp/',
         nav: [
             {text: 'Home', link: '/'},
         ],
